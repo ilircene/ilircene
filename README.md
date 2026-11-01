@@ -15,8 +15,8 @@ I'm a cyber threat intelligence and SOC analyst working across multiple client e
 
 | Project | What it is | Status |
 |---------|-----------|--------|
-| CVE prioritization tool | Ranks vulnerabilities from a Defender for Endpoint export using CISA KEV, EPSS and CVSS, and handles CVEs the NVD hasn't scored | Next up |
-| Incident response playbooks | Six generic playbooks (malware, phishing, ransomware, account compromise, BEC, data breach) with flowcharts and ATT&CK mapping | Planned |
+| Incident response playbooks | Six generic playbooks (malware, phishing, ransomware, account compromise, BEC, data breach) with flowcharts and ATT&CK mapping | Next up |
+| CVE prioritization tool | Ranks vulnerabilities from a Defender for Endpoint export using CISA KEV, EPSS and CVSS, and handles CVEs the NVD hasn't scored | Planned |
 
 ## Certifications
 
