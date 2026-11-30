@@ -1,28 +1,28 @@
 # Ilir Cene
 
-**Cyber Threat Intelligence & SOC Analyst · Microsoft Defender · Europe & Western Balkans threat landscape**
+**Cyber Threat Intelligence Analyst · OSINT · OPSEC · Europe & Western Balkans threat landscape**
 
-I'm a cyber threat intelligence and SOC analyst working across multiple client environments. I administer Microsoft Defender for Endpoint, run monthly vulnerability assessments, and write technical analysis and SOC playbooks. I want to go deeper into intelligence: how simple information turns into actionable steps for decision makers. Everything here is built from public data or my own lab.
+I work in cyber threat intelligence, with a background in SOC operations across multiple client environments: Microsoft Defender administration, monthly vulnerability assessments, technical analysis and playbooks. My focus is intelligence: turning raw information into clear assessments that decision makers can act on, and doing that research safely. Everything here is built from public data or my own lab.
 
 ## What I work on
 
 - **Threat intelligence:** turning public reporting into clear assessments and decisions, using MITRE ATT&CK and structured analytic techniques
+- **OSINT and OPSEC:** investigating safely, protecting the analyst, and measuring how exposed people and organizations are online
 - **Vulnerability prioritization:** combining CVSS, EPSS and CISA KEV instead of patching by severity alone
-- **Detection and response:** Microsoft Defender for Endpoint, Entra ID, Wazuh, and incident response aligned to NIST SP 800-61r3
 - **Regional focus:** the threat landscape in Europe and the Western Balkans
 
 ## Projects
 
 | Project | What it is | Status |
 |---------|-----------|--------|
-| Incident response playbooks | Six generic playbooks (malware, phishing, ransomware, account compromise, BEC, data breach) with flowcharts and ATT&CK mapping | Next up |
-| CVE prioritization tool | Ranks vulnerabilities from a Defender for Endpoint export using CISA KEV, EPSS and CVSS, and handles CVEs the NVD hasn't scored | Planned |
+| CTI program: threats to Europe's power grids | Intelligence requirements and collection plan for future cyber threats to European power grids. Separates real threats from blackout rumors and misinformation. Written for EU policymakers | Next up |
+| Flagship CTI report | A finished intelligence report built from the CTI program, with sourcing, confidence levels and ATT&CK mapping | Planned |
 
 ## Certifications
 
 CompTIA CySA+ · CompTIA Security+ · CompTIA CSAP · Cisco CCNA · ISC2 CC · arcX CTI 101
 
-Currently studying for **BTL1** (Blue Team Level 1).
+Currently working toward the **arcX Cyber Threat Intelligence Practitioner**, which also prepares me for the **CREST Practitioner Threat Intelligence Analyst (CPTIA)** exam.
 
 ## Education
 
