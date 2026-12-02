@@ -15,8 +15,8 @@ I work in cyber threat intelligence, with a background in SOC operations across 
 
 | Project | What it is | Status |
 |---------|-----------|--------|
-| CTI program: threats to Europe's power grids | Intelligence requirements and collection plan for future cyber threats to European power grids. Separates real threats from blackout rumors and misinformation. Written for EU policymakers | Next up |
-| Flagship CTI report | A finished intelligence report built from the CTI program, with sourcing, confidence levels and ATT&CK mapping | Planned |
+| CTI program: cyber threats to Europe's crisis supply | Intelligence requirements, collection plan and analytic method for tracking cyber threats to the systems Europe relies on in a crisis: energy, food cold chain, medical supply and water. Covers the EU and the Western Balkans, 2027 to 2030. | In progress |
+| Flagship CTI report | A finished intelligence report built from the CTI program, with sourcing, confidence levels and ATT&CK mapping | Next up |
 
 ## Certifications
 
